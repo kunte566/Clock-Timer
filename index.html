@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timmer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="outercontainer">
+        <div class="container">
+        <div class="countdown">
+           <div>
+            <p id="days">00</p><span>Days</span>
+        </div> 
+           <div>
+            <p id="hours">00 </p><span>Hours</span>
+           </div> 
+           <div>
+            <p id="minutes">00</p><span>Minutes</span>
+           </div>  
+           <div>
+            <p id="seconds">00 </p><span>Seconds</span>
+           </div> 
+        </div>
+        <div class ="popup">
+            <button class="button-17" id = "opens" role="button">Set Timer</button>
+        </div>
+        
+    </div>
+    </div>
+    <div class="modal" id="timer-modal">
+         <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Set Timer</h2>
+            <label for="enddate">Select Date:</label>
+            <input type="datetime-local" id="enddate" ><br><br>
+            <button class="save-time" id="save-time" role="button">Save</button>
+         </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
